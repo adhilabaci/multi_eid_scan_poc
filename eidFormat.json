@@ -1,0 +1,298 @@
+[
+    {
+        "jsonKey" : "IdNumber",
+        "friendlyName" : "Emirates ID Number"
+    },
+    {
+        "jsonKey" : "CardNumber",
+        "friendlyName" : "Card Number"
+    },
+    {
+        "jsonKey" : "IdType",
+        "friendlyName" : "ID Type"
+    },
+    {
+        "jsonKey" : "IssueDate",
+        "friendlyName" : "Issue Date"
+    },
+    {
+        "jsonKey" : "ExpiryDate",
+        "friendlyName" : "Expiry Date"
+    },
+    {
+        "jsonKey" : "TitleArabic",
+        "friendlyName" : "Title (Arabic)"
+    },
+    {
+        "jsonKey" : "FullNameArabic",
+        "friendlyName" : "Full Name (Arabic)"
+    },
+    {
+        "jsonKey" : "TitleEnglish",
+        "friendlyName" : "Title (English)"
+    },
+    {
+        "jsonKey" : "FullNameEnglish",
+        "friendlyName" : "Full Name (English)"
+    },
+    {
+        "jsonKey" : "Gender",
+        "friendlyName" : "Gender"
+    },
+    {
+        "jsonKey" : "NationalityArabic",
+        "friendlyName" : "Nationality (Arabic)"
+    },
+    {
+        "jsonKey" : "NationalityEnglish",
+        "friendlyName" : "Nationality (English)"
+    },
+    {
+        "jsonKey" : "NationalityCode",
+        "friendlyName" : "Nationality Code"
+    },
+    {
+        "jsonKey" : "DateOfBirth",
+        "friendlyName" : "Date of Birth"
+    },
+    {
+        "jsonKey" : "PlaceOfBirthArabic",
+        "friendlyName" : "Place of Birth (Arabic)"
+    },
+    {
+        "jsonKey" : "PlaceOfBirthEnglish",
+        "friendlyName" : "Place of Birth (English)"
+    },
+    {
+        "jsonKey" : "OccupationCode",
+        "friendlyName" : "Occupation Code"
+    },
+    {
+        "jsonKey" : "OccupationArabic",
+        "friendlyName" : "Occupation (Arabic)"
+    },
+    {
+        "jsonKey" : "OccupationEnglish",
+        "friendlyName" : "Occupation (English)"
+    },
+    {
+        "jsonKey" : "FamilyId",
+        "friendlyName" : "Family ID"
+    },
+    {
+        "jsonKey" : "OccupationTypeArabic",
+        "friendlyName" : "Occupation Type (Arabic)"
+    },
+    {
+        "jsonKey" : "OccupationTypeEnglish",
+        "friendlyName" : "Occupation Type (English)"
+    },
+    {
+        "jsonKey" : "OccupationFieldCode",
+        "friendlyName" : "Occupation Field Code"
+    },
+    {
+        "jsonKey" : "CompanyNameArabic",
+        "friendlyName" : "Company Name (Arabic)"
+    },
+    {
+        "jsonKey" : "CompanyNameEnglish",
+        "friendlyName" : "Company Name (English)"
+    },
+    {
+        "jsonKey" : "MaritalStatusCode",
+        "friendlyName" : "Marital Status Code"
+    },
+    {
+        "jsonKey" : "HusbandIdNumber",
+        "friendlyName" : "Husband's ID Number"
+    },
+    {
+        "jsonKey" : "SponsorTypeCode",
+        "friendlyName" : "Sponsor Type Code"
+    },
+    {
+        "jsonKey" : "SponsorUnifiedNumber",
+        "friendlyName" : "Sponsor Unified Number"
+    },
+    {
+        "jsonKey" : "SponsorName",
+        "friendlyName" : "Sponsor Name"
+    },
+    {
+        "jsonKey" : "ResidencyTypeCode",
+        "friendlyName" : "Residency Type Code"
+    },
+    {
+        "jsonKey" : "ResidencyNumber",
+        "friendlyName" : "Residency Number"
+    },
+    {
+        "jsonKey" : "ResidencyExpiryDate",
+        "friendlyName" : "Residency Expiry Date"
+    },
+    {
+        "jsonKey" : "PassportNumber",
+        "friendlyName" : "Passport Number"
+    },
+    {
+        "jsonKey" : "PassportTypeCode",
+        "friendlyName" : "Passport Type Code"
+    },
+    {
+        "jsonKey" : "PassportCountryCode",
+        "friendlyName" : "Passport Country Code"
+    },
+    {
+        "jsonKey" : "PassportCountryArabic",
+        "friendlyName" : "Passport Country (Arabic)"
+    },
+    {
+        "jsonKey" : "PassportCountryEnglish",
+        "friendlyName" : "Passport Country (English)"
+    },
+    {
+        "jsonKey" : "PassportIssueDate",
+        "friendlyName" : "Passport Issue Date"
+    },
+    {
+        "jsonKey" : "PassportExpiryDate",
+        "friendlyName" : "Passport Expiry Date"
+    },
+    {
+        "jsonKey" : "QualificationLevelCode",
+        "friendlyName" : "Qualification Level Code"
+    },
+    {
+        "jsonKey" : "QualificationLevelArabic",
+        "friendlyName" : "Qualification Level (Arabic)"
+    },
+    {
+        "jsonKey" : "QualificationLevelEnglish",
+        "friendlyName" : "Qualification Level (English)"
+    },
+    {
+        "jsonKey" : "DegreeDescriptionArabic",
+        "friendlyName" : "Degree Description (Arabic)"
+    },
+    {
+        "jsonKey" : "DegreeDescriptionEnglish",
+        "friendlyName" : "Degree Description (English)"
+    },
+    {
+        "jsonKey" : "FieldOfStudyCode",
+        "friendlyName" : "Field of Study Code"
+    },
+    {
+        "jsonKey" : "FieldOfStudyArabic",
+        "friendlyName" : "Field of Study (Arabic)"
+    },
+    {
+        "jsonKey" : "FieldOfStudyEnglish",
+        "friendlyName" : "Field of Study (English)"
+    },
+    {
+        "jsonKey" : "PlaceOfStudyArabic",
+        "friendlyName" : "Place of Study (Arabic)"
+    },
+    {
+        "jsonKey" : "PlaceOfStudyEnglish",
+        "friendlyName" : "Place of Study (English)"
+    },
+    {
+        "jsonKey" : "DateOfGraduation",
+        "friendlyName" : "Date of Graduation"
+    },
+    {
+        "jsonKey" : "MotherFullNameArabic",
+        "friendlyName" : "Mother's Full Name (Arabic)"
+    },
+    {
+        "jsonKey" : "MotherFullNameEnglish",
+        "friendlyName" : "Mother's Full Name (English)"
+    },
+    {
+        "jsonKey" : "AddressTypeCode",
+        "friendlyName" : "Address Type Code"
+    },
+    {
+        "jsonKey" : "LocationCode",
+        "friendlyName" : "Location Code"
+    },
+    {
+        "jsonKey" : "EmiratesCode",
+        "friendlyName" : "Emirates Code"
+    },
+    {
+        "jsonKey" : "EmiratesDescArabic",
+        "friendlyName" : "Emirates Description (Arabic)"
+    },
+    {
+        "jsonKey" : "EmiratesDescEnglish",
+        "friendlyName" : "Emirates Description (English)"
+    },
+    {
+        "jsonKey" : "CityCode",
+        "friendlyName" : "City Code"
+    },
+    {
+        "jsonKey" : "CityDescArabic",
+        "friendlyName" : "City Description (Arabic)"
+    },
+    {
+        "jsonKey" : "CityDescEnglish",
+        "friendlyName" : "City Description (English)"
+    },
+    {
+        "jsonKey" : "StreetArabic",
+        "friendlyName" : "Street (Arabic)"
+    },
+    {
+        "jsonKey" : "StreetEnglish",
+        "friendlyName" : "Street (English)"
+    },
+    {
+        "jsonKey" : "POBOX",
+        "friendlyName" : "P.O. Box"
+    },
+    {
+        "jsonKey" : "AreaCode",
+        "friendlyName" : "Area Code"
+    },
+    {
+        "jsonKey" : "AreaDescArabic",
+        "friendlyName" : "Area Description (Arabic)"
+    },
+    {
+        "jsonKey" : "AreaDescEnglish",
+        "friendlyName" : "Area Description (English)"
+    },
+    {
+        "jsonKey" : "BuildingNameArabic",
+        "friendlyName" : "Building Name (Arabic)"
+    },
+    {
+        "jsonKey" : "BuildingNameEnglish",
+        "friendlyName" : "Building Name (English)"
+    },
+    {
+        "jsonKey" : "FlatNo",
+        "friendlyName" : "Flat Number"
+    },
+    {
+        "jsonKey" : "ResidentPhoneNumber",
+        "friendlyName" : "Resident Phone Number"
+    },
+    {
+        "jsonKey" : "MobilePhoneNumber",
+        "friendlyName" : "Mobile Phone Number"
+    },
+    {
+        "jsonKey" : "Email",
+        "friendlyName" : "Email"
+    },
+    {
+        "jsonKey" : "LandPhoneNumber",
+        "friendlyName" : "Landline Phone Number"
+    }
+]

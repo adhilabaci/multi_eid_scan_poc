@@ -1,0 +1,21 @@
+directories:
+  output: release
+  buildResources: build
+appId: com.eidlink.app
+win:
+  target:
+    - nsis
+    - dir
+  icon: public/icon.ico
+  signAndEditExecutable: false
+npmRebuild: false
+asar: false
+files:
+  - filter:
+      - dist/**/*
+      - dist-electron/**/*
+      - public/**/*
+extraResources:
+  - from: public
+    to: public
+electronVersion: 30.5.1

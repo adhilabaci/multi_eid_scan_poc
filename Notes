@@ -1,0 +1,20 @@
+Before running the installer, ensure the following prerequisites are met:
+
+Frontend and Backend Repos are in the same folder/directory. i.e, structure as the installer script requires the file to be in(setup.iss).
+
+Name folders as follows:
+(As mentioed above both project folders should be in the same folder. ".bat" script mentioned should also be here if required due to "path too long" error)
+	1. "eidlink_electron_fork" (Frontend project folder)
+	2. "EIDLink_api_fork" (Backend project folder)
+
+Run both Frontend and Backend projects build commands in each project folder to ensure the latest changes are included in the installer.
+	1. Open a terminal in the Backend project folder and run:(Run this even if testing frontend as latest build will be loaded up by electron)
+		dotnet publish -r win-x64 --self-contained true -c Release
+
+	2. Open a terminal in the Frontend project folder and run:
+		npm run optimized-build
+
+Run setup.iss in Inno Setup to create the installer.
+IMP: If path is too long and installer creation fails,
+	1. Move "setup run create installer.bat" to the root where frontend and backend projects are located"
+	2. You can run the "setup run create installer.bat" file to run the setup.iss file by creating a temporary Drive:X

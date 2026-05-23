@@ -1,0 +1,98 @@
+# Ignore Visual Studio specific files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Ignore build output and bin/obj folders
+bin/
+obj/
+*.exe
+*.pdb
+*.cache
+*.ilk
+*.log
+*.sql
+*.sqlite
+*.swp
+*.userprefs
+
+
+# Ignore NuGet packages
+packages/
+!packages/repositories.config
+
+# Ignore build artifacts
+*.Build.*
+*.pidb
+*.tmp
+*.cache
+*.resource
+*.tlog
+*.csproj.user
+*.vbproj.user
+*.dbmdl
+*.dbproj.schemaview
+*.dbproj.user
+*.jfm
+
+# Ignore Rider and Resharper files
+.idea/
+*.sln.iml
+*.DotSettings.user
+_ReSharper*/
+**/ReSharper*/**
+resharper.xml
+
+# Ignore test results
+TestResults/
+nunit-*.xml
+coverage/
+*.coverage
+*.coveragexml
+
+# Ignore logs, database, and temp files
+*.log
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlproj.user
+*.rar
+
+# Ignore dependencies
+project.lock.json
+project.fragment.lock.json
+artifacts/
+node_modules/
+bower_components/
+
+# Ignore configuration files
+appsettings.json
+appsettings.Development.json
+secrets.json
+
+# Ignore Docker files
+.dockerignore
+docker-compose.override.yml
+.env
+
+# Ignore Mac OS files
+.DS_Store
+._*
+
+# Ignore Windows files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Ignore JetBrains Rider workspace
+.idea/
+*.sln.iml
+/installer/Frontend

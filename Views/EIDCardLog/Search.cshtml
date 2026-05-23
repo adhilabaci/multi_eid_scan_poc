@@ -1,0 +1,83 @@
+@model EIDCardLogSearchViewModel
+
+<h2>Search EID Card Logs</h2>
+
+<form method="post">
+    <label>Id Number:</label>
+    <input type="text" name="IdNumber" value="@Model.IdNumber" />
+
+    <label>Issue Date:</label>
+    <input type="date" name="IssueDate" value="@Model.IssueDate?.ToString("yyyy-MM-dd")" />
+
+    <label>Expiry Date:</label>
+    <input type="date" name="ExpiryDate" value="@Model.ExpiryDate?.ToString("yyyy-MM-dd")" />
+
+    <label>Full Name (English):</label>
+    <input type="text" name="FullNameEnglish" value="@Model.FullNameEnglish" />
+
+    <label>Full Name (Arabic):</label>
+    <input type="text" name="FullNameArabic" value="@Model.FullNameArabic" />
+
+    <label>Gender:</label>
+    <select name="Gender">
+        <option value="">Any</option>
+        <option value="M" @(Model.Gender == "M" ? "selected" : "")>Male</option>
+        <option value="F" @(Model.Gender == "F" ? "selected" : "")>Female</option>
+    </select>
+
+    <label>Nationality (Arabic):</label>
+    <input type="text" name="NationalityArabic" value="@Model.NationalityArabic" />
+
+    <label>Nationality (English):</label>
+    <input type="text" name="NationalityEnglish" value="@Model.NationalityEnglish" />
+
+    <label>Date of Birth:</label>
+    <input type="date" name="DateOfBirth" value="@Model.DateOfBirth?.ToString("yyyy-MM-dd")" />
+
+    <label>Mobile Phone Number:</label>
+    <input type="text" name="MobilePhoneNumber" value="@Model.MobilePhoneNumber" />
+
+    <button type="submit">Search</button>
+</form>
+
+<h3>Search Results</h3>
+@if (Model.SearchResults.Any())
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Id Number</th>
+                <th>Issue Date</th>
+                <th>Expiry Date</th>
+                <th>Full Name (English)</th>
+                <th>Full Name (Arabic)</th>
+                <th>Gender</th>
+                <th>Nationality (Arabic)</th>
+                <th>Nationality (English)</th>
+                <th>Date of Birth</th>
+                <th>Mobile Phone</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var log in Model.SearchResults)
+            {
+                <tr>
+                    <td>@log.EIDCard.IdNumber</td>
+                    <td>@log.EIDCard.IssueDate?.ToShortDateString()</td>
+                    <td>@log.EIDCard.ExpiryDate?.ToShortDateString()</td>
+                    <td>@log.EIDCard.FullNameEnglish</td>
+                    <td>@log.EIDCard.FullNameArabic</td>
+                    <td>@log.EIDCard.Gender</td>
+                    <td>@log.EIDCard.NationalityArabic</td>
+                    <td>@log.EIDCard.NationalityEnglish</td>
+                    <td>@log.EIDCard.DateOfBirth?.ToShortDateString()</td>
+                    <td>@log.EIDCard.MobilePhoneNumber</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p>No records found.</p>
+}
